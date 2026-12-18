@@ -51,7 +51,13 @@ class _LogScreenState extends State<LogScreen> {
         return ListView.builder(
           itemCount: taskContainerList.length,
           itemBuilder: (context, index) {
-            var task = LogModel.fromJson(taskContainerList[index]);
+            final storedTask = taskContainerList[index];
+            if (storedTask is! Map) {
+              throw FormatException(
+                'Expected a map for log entry at index $index.',
+              );
+            }
+            var task = LogModel.fromJson(Map<String, dynamic>.from(storedTask));
             return ListTile(
               contentPadding: const EdgeInsets.symmetric(
                 horizontal: 16,
