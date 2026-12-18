@@ -1,0 +1,39 @@
+name: take_home_logs
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.13.7
+
+dependencies:
+  cupertino_icons: ^1.0.5
+  flutter_bloc: ^9.1.2
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  intl: ^0.20.2
+  equatable: ^2.1.0
+  go_router: ^17.3.0
+  shared_preferences: ^2.5.4
+  flutter_dotenv: ^6.0.0
+  get_it: ^9.2.0
+  cached_network_image: ^3.4.1
+  provider: ^6.1.5
+  flutter_riverpod: ^3.3.1
+  logging: ^1.3.0
+  flutter:
+    sdk: flutter
+
+domain: 
+    path: ../packages/domain_th
+
+    flutter:
+      sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
